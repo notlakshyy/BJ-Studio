@@ -11,7 +11,7 @@
 
 **Do not open a public issue.** Use GitHub's private reporting flow instead:
 
-https://github.com/BhagattJii/BJ-Studio/security/advisories/new
+https://github.com/notlakshyy/BJ-Studio/security/advisories/new
 
 Please include the affected version/commit, reproduction steps and the impact. You can expect an acknowledgement within 72 hours and a fix or mitigation plan within 14 days.
 

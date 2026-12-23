@@ -5,7 +5,7 @@
 **Privacy-first AI chat app — your key, your Drive, your data.**
 
 [![Live app](https://img.shields.io/badge/live-bjstudioai.vercel.app-4c9aff?style=flat-square&logo=vercel)](https://bjstudioai.vercel.app)
-[![CI](https://github.com/BhagattJii/BJ-Studio/actions/workflows/ci.yml/badge.svg)](https://github.com/BhagattJii/BJ-Studio/actions/workflows/ci.yml)
+[![CI](https://github.com/notlakshyy/BJ-Studio/actions/workflows/ci.yml/badge.svg)](https://github.com/notlakshyy/BJ-Studio/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-green.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178c6?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=nextdotjs)](https://nextjs.org)
@@ -106,7 +106,7 @@ Pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) for the loc
 
 ## Security
 
-Found a vulnerability? Report it privately via [GitHub Security Advisories](https://github.com/BhagattJii/BJ-Studio/security/advisories/new) — see [SECURITY.md](SECURITY.md).
+Found a vulnerability? Report it privately via [GitHub Security Advisories](https://github.com/notlakshyy/BJ-Studio/security/advisories/new) — see [SECURITY.md](SECURITY.md).
 
 ## Credits & license
 
