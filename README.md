@@ -110,4 +110,4 @@ Found a vulnerability? Report it privately via [GitHub Security Advisories](http
 
 ## Credits & license
 
-UI and app structure derived from [Vercel's Chatbot template](https://github.com/vercel/chatbot) (Apache-2.0). Client-only storage/encryption/BYOK layer by BhagattJii. Licensed under Apache-2.0 — see [LICENSE](./LICENSE).
+UI and app structure derived from [Vercel's Chatbot template](https://github.com/vercel/chatbot) (Apache-2.0). Client-only storage/encryption/BYOK layer by notlakshyy. Licensed under Apache-2.0 — see [LICENSE](./LICENSE).
